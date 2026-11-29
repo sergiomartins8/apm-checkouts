@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:38:20+00:00",
+  "generated_at": "2026-11-29T09:24:53+00:00",
   "scopes": {
     "today": {
       "start": "2026-11-29",
@@ -189,9 +189,9 @@
                 },
                 {
                   "property": "Gloria 1F",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 4,
+                  "people": 1,
                   "empty_days": null
                 },
                 {
@@ -583,9 +583,9 @@
                 },
                 {
                   "property": "Gloria 1F",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 4,
+                  "people": 1,
                   "empty_days": null
                 },
                 {
@@ -661,6 +661,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 2
+                },
+                {
+                  "property": "Gloria 1F",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
                 }
               ]
             },
