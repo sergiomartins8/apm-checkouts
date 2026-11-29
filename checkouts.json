@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:55:12+00:00",
+  "generated_at": "2026-11-29T22:28:49+00:00",
   "scopes": {
     "today": {
       "start": "2026-11-29",
@@ -146,7 +146,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 24
                 }
               ]
             }
@@ -527,7 +527,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 24
                 }
               ]
             },
@@ -540,7 +540,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 8
                 }
               ]
             }
@@ -654,7 +654,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 19
+                  "empty_days": 3
                 }
               ]
             },
@@ -689,6 +689,13 @@
               "date": "2026-12-06",
               "weekday": "Domingo",
               "checkouts": [
+                {
+                  "property": "Canal K",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 15
+                },
                 {
                   "property": "GreenView D",
                   "back_to_back": false,
