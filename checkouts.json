@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:24:53+00:00",
+  "generated_at": "2026-11-29T14:55:12+00:00",
   "scopes": {
     "today": {
       "start": "2026-11-29",
@@ -75,7 +75,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 14
+                  "empty_days": 5
                 },
                 {
                   "property": "Canal L",
@@ -182,10 +182,10 @@
                 },
                 {
                   "property": "Blanc 18 1.7 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 7
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 1,
+                  "empty_days": null
                 },
                 {
                   "property": "Gloria 1F",
@@ -354,7 +354,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 6
+                  "empty_days": 3
                 }
               ]
             },
@@ -456,7 +456,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 14
+                  "empty_days": 5
                 },
                 {
                   "property": "Canal L",
@@ -576,10 +576,10 @@
                 },
                 {
                   "property": "Blanc 18 1.7 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 7
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 1,
+                  "empty_days": null
                 },
                 {
                   "property": "Gloria 1F",
@@ -602,6 +602,13 @@
               "weekday": "Terça",
               "checkouts": [
                 {
+                  "property": "Blanc 18 1.7 A",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 6
+                },
+                {
                   "property": "Blanc 18 3.6",
                   "back_to_back": false,
                   "nights": null,
@@ -614,6 +621,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 3
+                },
+                {
+                  "property": "GreenView D",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
                 },
                 {
                   "property": "Ria Laço F",
