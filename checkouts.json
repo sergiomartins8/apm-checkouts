@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:41:39+00:00",
+  "generated_at": "2026-11-30T08:39:28+00:00",
   "scopes": {
     "today": {
       "start": "2026-11-30",
@@ -22,9 +22,9 @@
               "checkouts": [
                 {
                   "property": "iConik 0.1",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
                   "empty_days": null
                 },
                 {
@@ -76,13 +76,6 @@
                   "nights": 4,
                   "people": 1,
                   "empty_days": null
-                },
-                {
-                  "property": "Beira Ria 2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 6
                 },
                 {
                   "property": "Beira Ria Loft",
@@ -145,6 +138,13 @@
               "date": "2026-12-01",
               "weekday": "Terça",
               "checkouts": [
+                {
+                  "property": "Beira Ria 2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
+                },
                 {
                   "property": "Blanc 18 1.7 A",
                   "back_to_back": false,
@@ -214,9 +214,9 @@
               "checkouts": [
                 {
                   "property": "iConik 0.1",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
                   "empty_days": null
                 },
                 {
@@ -228,6 +228,19 @@
                 },
                 {
                   "property": "iConik 2.2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                }
+              ]
+            },
+            {
+              "date": "2026-12-02",
+              "weekday": "Quarta",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -296,13 +309,6 @@
                   "empty_days": null
                 },
                 {
-                  "property": "Beira Ria 2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 6
-                },
-                {
                   "property": "Beira Ria Loft",
                   "back_to_back": false,
                   "nights": null,
@@ -336,6 +342,13 @@
               "date": "2026-12-01",
               "weekday": "Terça",
               "checkouts": [
+                {
+                  "property": "Beira Ria 2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
+                },
                 {
                   "property": "Blanc 18 1.7 A",
                   "back_to_back": false,
