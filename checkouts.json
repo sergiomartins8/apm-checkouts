@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:31:27+00:00",
+  "generated_at": "2026-12-02T21:00:58+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-02",
@@ -122,9 +122,9 @@
               "checkouts": [
                 {
                   "property": "Cais do Sal E",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 5,
+                  "people": 4,
                   "empty_days": null
                 },
                 {
@@ -209,7 +209,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 2
                 }
               ]
             },
@@ -244,7 +244,21 @@
               "weekday": "Domingo",
               "checkouts": [
                 {
+                  "property": "iConik 1.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
+                },
+                {
                   "property": "iConik 1.2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 2.2",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -255,7 +269,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 24
                 }
               ]
             }
@@ -286,7 +300,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 1
                 }
               ]
             },
@@ -296,9 +310,9 @@
               "checkouts": [
                 {
                   "property": "Cais do Sal E",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 5,
+                  "people": 4,
                   "empty_days": null
                 },
                 {
@@ -311,9 +325,29 @@
               ]
             },
             {
+              "date": "2026-12-04",
+              "weekday": "Sexta",
+              "checkouts": [
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
+                }
+              ]
+            },
+            {
               "date": "2026-12-06",
               "weekday": "Domingo",
               "checkouts": [
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
                 {
                   "property": "NB Life V",
                   "back_to_back": false,
@@ -365,7 +399,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 27
                 }
               ]
             },
@@ -407,13 +441,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 2
-                },
-                {
-                  "property": "Square B",
-                  "back_to_back": true,
-                  "nights": 1,
-                  "people": 1,
-                  "empty_days": null
                 }
               ]
             },
@@ -487,7 +514,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 1
                 },
                 {
                   "property": "Blanc 28 2.10",
@@ -495,7 +522,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 2
-                },
+                }
+              ]
+            },
+            {
+              "date": "2026-12-05",
+              "weekday": "Sábado",
+              "checkouts": [
                 {
                   "property": "Gloria 1F",
                   "back_to_back": false,
@@ -535,7 +568,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 20
+                  "empty_days": 18
                 }
               ]
             }
@@ -576,6 +609,19 @@
         {
           "team": "Margarida",
           "days": [
+            {
+              "date": "2026-12-08",
+              "weekday": "Terça",
+              "checkouts": [
+                {
+                  "property": "Cais do Sal E",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                }
+              ]
+            },
             {
               "date": "2026-12-13",
               "weekday": "Domingo",
@@ -632,6 +678,13 @@
               "date": "2026-12-08",
               "weekday": "Terça",
               "checkouts": [
+                {
+                  "property": "Beira Ria Loft",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
                 {
                   "property": "Blanc 7 2.3",
                   "back_to_back": false,
@@ -705,7 +758,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": null
-                },
+                }
+              ]
+            },
+            {
+              "date": "2026-12-13",
+              "weekday": "Domingo",
+              "checkouts": [
                 {
                   "property": "Blanc 18 1.7 A",
                   "back_to_back": false,
