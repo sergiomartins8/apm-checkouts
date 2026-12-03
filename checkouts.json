@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T09:20:42+00:00",
+  "generated_at": "2026-12-03T09:45:08+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-03",
@@ -554,7 +554,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 160
                 },
                 {
                   "property": "Blanc 18 1.7 A",
