@@ -1,82 +1,7 @@
 {
-  "generated_at": "2026-12-03T09:45:08+00:00",
+  "generated_at": "2026-12-04T07:07:02+00:00",
   "scopes": {
     "today": {
-      "start": "2026-12-03",
-      "end": "2026-12-03",
-      "teams": [
-        {
-          "team": "Aline",
-          "days": []
-        },
-        {
-          "team": "Liliane",
-          "days": []
-        },
-        {
-          "team": "Mara Cardoso",
-          "days": [
-            {
-              "date": "2026-12-03",
-              "weekday": "Quinta",
-              "checkouts": [
-                {
-                  "property": "iConik 1.2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "team": "Margarida",
-          "days": [
-            {
-              "date": "2026-12-03",
-              "weekday": "Quinta",
-              "checkouts": [
-                {
-                  "property": "Cais do Sal E",
-                  "back_to_back": true,
-                  "nights": 5,
-                  "people": 4,
-                  "empty_days": null
-                },
-                {
-                  "property": "White 405",
-                  "back_to_back": true,
-                  "nights": 4,
-                  "people": 1,
-                  "empty_days": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "team": "Sirlane",
-          "days": [
-            {
-              "date": "2026-12-03",
-              "weekday": "Quinta",
-              "checkouts": [
-                {
-                  "property": "Tomasias 23 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 7
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "tomorrow": {
       "start": "2026-12-04",
       "end": "2026-12-04",
       "teams": [
@@ -90,7 +15,28 @@
         },
         {
           "team": "Mara Cardoso",
-          "days": []
+          "days": [
+            {
+              "date": "2026-12-04",
+              "weekday": "Sexta",
+              "checkouts": [
+                {
+                  "property": "iConik 1.2",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 3.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
+                }
+              ]
+            }
+          ]
         },
         {
           "team": "Margarida",
@@ -143,6 +89,53 @@
                   "back_to_back": true,
                   "nights": 2,
                   "people": 2,
+                  "empty_days": null
+                },
+                {
+                  "property": "Canal K",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "tomorrow": {
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "teams": [
+        {
+          "team": "Aline",
+          "days": []
+        },
+        {
+          "team": "Liliane",
+          "days": []
+        },
+        {
+          "team": "Mara Cardoso",
+          "days": []
+        },
+        {
+          "team": "Margarida",
+          "days": []
+        },
+        {
+          "team": "Sirlane",
+          "days": [
+            {
+              "date": "2026-12-05",
+              "weekday": "Sábado",
+              "checkouts": [
+                {
+                  "property": "Gloria 1F",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
                   "empty_days": null
                 }
               ]
@@ -225,6 +218,26 @@
               "checkouts": [
                 {
                   "property": "iConik 1.2",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
+                }
+              ]
+            },
+            {
+              "date": "2026-12-04",
+              "weekday": "Sexta",
+              "checkouts": [
+                {
+                  "property": "iConik 1.2",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 3.1",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -426,7 +439,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 4
                 },
                 {
                   "property": "Canal I",
@@ -460,7 +473,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 4
+                  "empty_days": 2
                 },
                 {
                   "property": "Blanc 18 1.7 A",
@@ -481,7 +494,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 3
+                  "empty_days": 1
                 },
                 {
                   "property": "Square B",
@@ -529,6 +542,13 @@
                   "nights": 2,
                   "people": 2,
                   "empty_days": null
+                },
+                {
+                  "property": "Canal K",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
                 }
               ]
             },
@@ -555,6 +575,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 160
+                },
+                {
+                  "property": "Beira Ria 2",
+                  "back_to_back": true,
+                  "nights": 6,
+                  "people": 3,
+                  "empty_days": null
                 },
                 {
                   "property": "Blanc 18 1.7 A",
@@ -664,6 +691,19 @@
               ]
             },
             {
+              "date": "2026-12-09",
+              "weekday": "Quarta",
+              "checkouts": [
+                {
+                  "property": "DOCA 1 A 1.2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                }
+              ]
+            },
+            {
               "date": "2026-12-13",
               "weekday": "Domingo",
               "checkouts": [
@@ -708,9 +748,9 @@
                 },
                 {
                   "property": "Gloria 1D",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 2,
                   "empty_days": null
                 },
                 {
@@ -784,6 +824,19 @@
               ]
             },
             {
+              "date": "2026-12-10",
+              "weekday": "Quinta",
+              "checkouts": [
+                {
+                  "property": "Gloria 1D",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                }
+              ]
+            },
+            {
               "date": "2026-12-11",
               "weekday": "Sexta",
               "checkouts": [
@@ -809,6 +862,13 @@
               "checkouts": [
                 {
                   "property": "Beira Ria 2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Blanc 18 3.6",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
