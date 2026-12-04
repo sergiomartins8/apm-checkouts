@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:07:02+00:00",
+  "generated_at": "2026-12-04T09:09:04+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-04",
@@ -527,7 +527,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 2
+                  "empty_days": 1
                 },
                 {
                   "property": "Beira Ria Loft",
@@ -575,6 +575,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 160
+                },
+                {
+                  "property": "Beira Ria 1",
+                  "back_to_back": true,
+                  "nights": 5,
+                  "people": 1,
+                  "empty_days": null
                 },
                 {
                   "property": "Beira Ria 2",
@@ -744,14 +751,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 14
-                },
-                {
-                  "property": "Gloria 1D",
-                  "back_to_back": true,
-                  "nights": 3,
-                  "people": 2,
-                  "empty_days": null
+                  "empty_days": 1
                 },
                 {
                   "property": "GreenView F",
@@ -853,6 +853,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": null
+                },
+                {
+                  "property": "Canal K",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 10
                 }
               ]
             },
