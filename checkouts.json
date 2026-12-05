@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:04:37+00:00",
+  "generated_at": "2026-12-05T19:48:19+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-05",
@@ -107,7 +107,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 1
                 },
                 {
                   "property": "iConik 3.1",
@@ -129,6 +129,13 @@
               "checkouts": [
                 {
                   "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Historia",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -365,7 +372,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 1
                 },
                 {
                   "property": "iConik 3.1",
@@ -443,7 +450,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 1
                 }
               ]
             },
@@ -453,6 +460,13 @@
               "checkouts": [
                 {
                   "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Historia",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -755,6 +769,19 @@
                   "empty_days": null
                 }
               ]
+            },
+            {
+              "date": "2026-12-11",
+              "weekday": "Sexta",
+              "checkouts": [
+                {
+                  "property": "iConik 2.2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                }
+              ]
             }
           ]
         },
@@ -787,6 +814,13 @@
               "checkouts": [
                 {
                   "property": "Cais do Sal E",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Vela Marina FF",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
