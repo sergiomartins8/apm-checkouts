@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:48:19+00:00",
+  "generated_at": "2026-12-05T21:29:06+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-05",
@@ -7,6 +7,10 @@
       "teams": [
         {
           "team": "Aline",
+          "days": []
+        },
+        {
+          "team": "Daiane",
           "days": []
         },
         {
@@ -68,6 +72,10 @@
       "teams": [
         {
           "team": "Aline",
+          "days": []
+        },
+        {
+          "team": "Daiane",
           "days": []
         },
         {
@@ -234,6 +242,10 @@
       "teams": [
         {
           "team": "Aline",
+          "days": []
+        },
+        {
+          "team": "Daiane",
           "days": []
         },
         {
@@ -751,6 +763,10 @@
           "days": []
         },
         {
+          "team": "Daiane",
+          "days": []
+        },
+        {
           "team": "Liliane",
           "days": []
         },
@@ -909,7 +925,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 23
                 },
                 {
                   "property": "Blanc 7 2.3",
