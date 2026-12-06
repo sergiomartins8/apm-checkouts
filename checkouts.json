@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:48:00+00:00",
+  "generated_at": "2026-12-06T14:22:49+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-06",
@@ -33,10 +33,10 @@
                 },
                 {
                   "property": "iConik 1.2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "iConik 2.1",
@@ -47,10 +47,10 @@
                 },
                 {
                   "property": "iConik 2.2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "iConik 3.1",
@@ -125,10 +125,10 @@
                 },
                 {
                   "property": "Blanc 18 1.7 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Blanc 28 2.10",
@@ -189,7 +189,28 @@
         },
         {
           "team": "Mara Cardoso",
-          "days": []
+          "days": [
+            {
+              "date": "2026-12-07",
+              "weekday": "Segunda",
+              "checkouts": [
+                {
+                  "property": "iConik 1.2",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 1,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 2.2",
+                  "back_to_back": true,
+                  "nights": 4,
+                  "people": 1,
+                  "empty_days": null
+                }
+              ]
+            }
+          ]
         },
         {
           "team": "Margarida",
@@ -223,6 +244,13 @@
               "date": "2026-12-07",
               "weekday": "Segunda",
               "checkouts": [
+                {
+                  "property": "Blanc 18 1.7 A",
+                  "back_to_back": true,
+                  "nights": 6,
+                  "people": 1,
+                  "empty_days": null
+                },
                 {
                   "property": "Canal G",
                   "back_to_back": false,
@@ -395,10 +423,10 @@
                 },
                 {
                   "property": "iConik 1.2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "iConik 2.1",
@@ -409,10 +437,10 @@
                 },
                 {
                   "property": "iConik 2.2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "iConik 3.1",
@@ -736,10 +764,10 @@
                 },
                 {
                   "property": "Blanc 18 1.7 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Blanc 28 2.10",
@@ -801,6 +829,26 @@
         {
           "team": "Mara Cardoso",
           "days": [
+            {
+              "date": "2026-12-07",
+              "weekday": "Segunda",
+              "checkouts": [
+                {
+                  "property": "iConik 1.2",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 1,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 2.2",
+                  "back_to_back": true,
+                  "nights": 4,
+                  "people": 1,
+                  "empty_days": null
+                }
+              ]
+            },
             {
               "date": "2026-12-08",
               "weekday": "Terça",
@@ -927,6 +975,13 @@
               "date": "2026-12-07",
               "weekday": "Segunda",
               "checkouts": [
+                {
+                  "property": "Blanc 18 1.7 A",
+                  "back_to_back": true,
+                  "nights": 6,
+                  "people": 1,
+                  "empty_days": null
+                },
                 {
                   "property": "Canal G",
                   "back_to_back": false,
