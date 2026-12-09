@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T00:32:18+00:00",
+  "generated_at": "2026-12-09T08:28:57+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-09",
@@ -49,13 +49,6 @@
               "date": "2026-12-09",
               "weekday": "Quarta",
               "checkouts": [
-                {
-                  "property": "DOCA 1 A 1.2",
-                  "back_to_back": true,
-                  "nights": 3,
-                  "people": 1,
-                  "empty_days": null
-                },
                 {
                   "property": "White 405",
                   "back_to_back": false,
@@ -334,13 +327,6 @@
               "date": "2026-12-09",
               "weekday": "Quarta",
               "checkouts": [
-                {
-                  "property": "DOCA 1 A 1.2",
-                  "back_to_back": true,
-                  "nights": 3,
-                  "people": 1,
-                  "empty_days": null
-                },
                 {
                   "property": "White 405",
                   "back_to_back": false,
