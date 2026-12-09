@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T14:06:25+00:00",
+  "generated_at": "2026-12-09T15:46:36+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-09",
@@ -137,7 +137,21 @@
         },
         {
           "team": "Margarida",
-          "days": []
+          "days": [
+            {
+              "date": "2026-12-10",
+              "weekday": "Quinta",
+              "checkouts": [
+                {
+                  "property": "Cais do Sal J",
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 2,
+                  "empty_days": null
+                }
+              ]
+            }
+          ]
         },
         {
           "team": "Sirlane",
@@ -312,7 +326,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 2
+                  "empty_days": 1
                 },
                 {
                   "property": "Vela Marina FF",
@@ -333,6 +347,19 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 15
+                }
+              ]
+            },
+            {
+              "date": "2026-12-10",
+              "weekday": "Quinta",
+              "checkouts": [
+                {
+                  "property": "Cais do Sal J",
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 2,
+                  "empty_days": null
                 }
               ]
             },
