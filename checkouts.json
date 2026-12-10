@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:06:02+00:00",
+  "generated_at": "2026-12-10T09:31:56+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-10",
@@ -173,13 +173,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 10
-                },
-                {
-                  "property": "Gloria 1F",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
                 }
               ]
             }
@@ -582,7 +575,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 10
+                  "empty_days": 1
                 }
               ]
             },
@@ -630,13 +623,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 10
-                },
-                {
-                  "property": "Gloria 1F",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
                 }
               ]
             },
@@ -712,6 +698,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 17
+                },
+                {
+                  "property": "Square B",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 6
                 }
               ]
             }
@@ -791,6 +784,13 @@
               "date": "2026-12-15",
               "weekday": "Terça",
               "checkouts": [
+                {
+                  "property": "Gloria 1F",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
                 {
                   "property": "Tomasias 23 A",
                   "back_to_back": false,
