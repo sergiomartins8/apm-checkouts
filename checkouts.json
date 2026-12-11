@@ -1,79 +1,7 @@
 {
-  "generated_at": "2026-12-10T09:31:56+00:00",
+  "generated_at": "2026-12-11T01:02:06+00:00",
   "scopes": {
     "today": {
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "teams": [
-        {
-          "team": "Aline",
-          "days": []
-        },
-        {
-          "team": "Daiane",
-          "days": []
-        },
-        {
-          "team": "Liliane",
-          "days": []
-        },
-        {
-          "team": "Mara Cardoso",
-          "days": [
-            {
-              "date": "2026-12-10",
-              "weekday": "Quinta",
-              "checkouts": [
-                {
-                  "property": "iConik 3.1",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 20
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "team": "Margarida",
-          "days": [
-            {
-              "date": "2026-12-10",
-              "weekday": "Quinta",
-              "checkouts": [
-                {
-                  "property": "Cais do Sal J",
-                  "back_to_back": true,
-                  "nights": 3,
-                  "people": 2,
-                  "empty_days": null
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "team": "Sirlane",
-          "days": [
-            {
-              "date": "2026-12-10",
-              "weekday": "Quinta",
-              "checkouts": [
-                {
-                  "property": "Gloria 1D",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "tomorrow": {
       "start": "2026-12-11",
       "end": "2026-12-11",
       "teams": [
@@ -169,10 +97,103 @@
                 },
                 {
                   "property": "Canal K",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "tomorrow": {
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "teams": [
+        {
+          "team": "Aline",
+          "days": []
+        },
+        {
+          "team": "Daiane",
+          "days": []
+        },
+        {
+          "team": "Liliane",
+          "days": []
+        },
+        {
+          "team": "Mara Cardoso",
+          "days": []
+        },
+        {
+          "team": "Margarida",
+          "days": [
+            {
+              "date": "2026-12-12",
+              "weekday": "Sábado",
+              "checkouts": [
+                {
+                  "property": "DOCA 1 A 1.2",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 10
+                  "empty_days": 19
+                },
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "team": "Sirlane",
+          "days": [
+            {
+              "date": "2026-12-12",
+              "weekday": "Sábado",
+              "checkouts": [
+                {
+                  "property": "Beira Ria 2",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 4,
+                  "empty_days": null
+                },
+                {
+                  "property": "Blanc 18 3.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Blanc 28 2.10",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 11
+                },
+                {
+                  "property": "Canal I",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
+                },
+                {
+                  "property": "GreenView D",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 12
                 }
               ]
             }
@@ -485,7 +506,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 16
+                  "empty_days": 4
                 },
                 {
                   "property": "Blanc 7 2.3",
@@ -619,10 +640,10 @@
                 },
                 {
                   "property": "Canal K",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 10
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
                 }
               ]
             },
@@ -679,6 +700,13 @@
                   "empty_days": null
                 },
                 {
+                  "property": "Beira Ria Loft",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
+                },
+                {
                   "property": "Blanc 18 1.7 A",
                   "back_to_back": false,
                   "nights": null,
@@ -694,10 +722,17 @@
                 },
                 {
                   "property": "Canal I",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 1,
+                  "empty_days": null
+                },
+                {
+                  "property": "Canal K",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 17
+                  "empty_days": null
                 },
                 {
                   "property": "Square B",
@@ -772,6 +807,13 @@
               "weekday": "Segunda",
               "checkouts": [
                 {
+                  "property": "Canal I",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 16
+                },
+                {
                   "property": "Ruela 96",
                   "back_to_back": false,
                   "nights": null,
@@ -796,7 +838,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 16
                 }
               ]
             },
