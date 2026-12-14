@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:01:44+00:00",
+  "generated_at": "2026-12-14T12:11:08+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-14",
@@ -48,9 +48,9 @@
               "checkouts": [
                 {
                   "property": "Blanc 18 1.6 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 6,
+                  "people": 2,
                   "empty_days": null
                 },
                 {
@@ -58,13 +58,6 @@
                   "back_to_back": true,
                   "nights": 5,
                   "people": 2,
-                  "empty_days": null
-                },
-                {
-                  "property": "Gloria 1D",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
                   "empty_days": null
                 },
                 {
@@ -112,7 +105,7 @@
               "weekday": "Terça",
               "checkouts": [
                 {
-                  "property": "Gloria 1F",
+                  "property": "Gloria 1D",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -182,6 +175,19 @@
               ]
             },
             {
+              "date": "2026-12-19",
+              "weekday": "Sábado",
+              "checkouts": [
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 11
+                }
+              ]
+            },
+            {
               "date": "2026-12-20",
               "weekday": "Domingo",
               "checkouts": [
@@ -205,9 +211,9 @@
               "checkouts": [
                 {
                   "property": "Blanc 18 1.6 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 6,
+                  "people": 2,
                   "empty_days": null
                 },
                 {
@@ -232,13 +238,6 @@
               "checkouts": [
                 {
                   "property": "Gloria 1D",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
-                },
-                {
-                  "property": "Gloria 1F",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -303,6 +302,26 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 12
+                },
+                {
+                  "property": "Gloria 1F",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                }
+              ]
+            },
+            {
+              "date": "2026-12-20",
+              "weekday": "Domingo",
+              "checkouts": [
+                {
+                  "property": "Blanc 18 1.6 A",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
                 }
               ]
             }
