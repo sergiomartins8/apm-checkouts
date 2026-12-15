@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:15:39+00:00",
+  "generated_at": "2026-12-15T09:06:00+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-15",
@@ -32,13 +32,6 @@
               "date": "2026-12-15",
               "weekday": "Terça",
               "checkouts": [
-                {
-                  "property": "Gloria 1D",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
-                },
                 {
                   "property": "Tomasias 23 A",
                   "back_to_back": false,
@@ -208,13 +201,6 @@
               "weekday": "Terça",
               "checkouts": [
                 {
-                  "property": "Gloria 1D",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
-                },
-                {
                   "property": "Tomasias 23 A",
                   "back_to_back": false,
                   "nights": null,
@@ -351,6 +337,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 3
+                },
+                {
+                  "property": "Gloria 1D",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
                 },
                 {
                   "property": "Ria Laço F",
