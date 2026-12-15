@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:30:23+00:00",
+  "generated_at": "2026-12-15T21:05:47+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-15",
@@ -63,7 +63,21 @@
         },
         {
           "team": "Mara Cardoso",
-          "days": []
+          "days": [
+            {
+              "date": "2026-12-16",
+              "weekday": "Quarta",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 15
+                }
+              ]
+            }
+          ]
         },
         {
           "team": "Margarida",
@@ -94,6 +108,19 @@
         {
           "team": "Mara Cardoso",
           "days": [
+            {
+              "date": "2026-12-16",
+              "weekday": "Quarta",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 15
+                }
+              ]
+            },
             {
               "date": "2026-12-19",
               "weekday": "Sábado",
@@ -255,6 +282,13 @@
                 },
                 {
                   "property": "Canal G",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 12
+                },
+                {
+                  "property": "Canal K",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
