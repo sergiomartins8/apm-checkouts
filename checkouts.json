@@ -1,51 +1,7 @@
 {
-  "generated_at": "2026-12-15T21:05:47+00:00",
+  "generated_at": "2026-12-16T09:42:46+00:00",
   "scopes": {
     "today": {
-      "start": "2026-12-15",
-      "end": "2026-12-15",
-      "teams": [
-        {
-          "team": "Aline",
-          "days": []
-        },
-        {
-          "team": "Daiane",
-          "days": []
-        },
-        {
-          "team": "Liliane",
-          "days": []
-        },
-        {
-          "team": "Mara Cardoso",
-          "days": []
-        },
-        {
-          "team": "Margarida",
-          "days": []
-        },
-        {
-          "team": "Sirlane",
-          "days": [
-            {
-              "date": "2026-12-15",
-              "weekday": "Terça",
-              "checkouts": [
-                {
-                  "property": "Tomasias 23 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 16
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "tomorrow": {
       "start": "2026-12-16",
       "end": "2026-12-16",
       "teams": [
@@ -86,6 +42,50 @@
         {
           "team": "Sirlane",
           "days": []
+        }
+      ]
+    },
+    "tomorrow": {
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "teams": [
+        {
+          "team": "Aline",
+          "days": []
+        },
+        {
+          "team": "Daiane",
+          "days": []
+        },
+        {
+          "team": "Liliane",
+          "days": []
+        },
+        {
+          "team": "Mara Cardoso",
+          "days": []
+        },
+        {
+          "team": "Margarida",
+          "days": []
+        },
+        {
+          "team": "Sirlane",
+          "days": [
+            {
+              "date": "2026-12-17",
+              "weekday": "Quinta",
+              "checkouts": [
+                {
+                  "property": "Canal L",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 7
+                }
+              ]
+            }
+          ]
         }
       ]
     },
@@ -255,9 +255,9 @@
               "checkouts": [
                 {
                   "property": "Beira Ria 2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 4,
+                  "people": 2,
                   "empty_days": null
                 },
                 {
@@ -392,6 +392,19 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 10
+                }
+              ]
+            },
+            {
+              "date": "2026-12-22",
+              "weekday": "Terça",
+              "checkouts": [
+                {
+                  "property": "Beira Ria 2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
                 }
               ]
             },
