@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:42:46+00:00",
+  "generated_at": "2026-12-16T19:46:15+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-16",
@@ -77,6 +77,20 @@
               "weekday": "Quinta",
               "checkouts": [
                 {
+                  "property": "Blanc 18 3.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Blanc 28 2.10",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 6
+                },
+                {
                   "property": "Canal L",
                   "back_to_back": false,
                   "nights": null,
@@ -118,6 +132,19 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 15
+                }
+              ]
+            },
+            {
+              "date": "2026-12-18",
+              "weekday": "Sexta",
+              "checkouts": [
+                {
+                  "property": "iConik 2.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
                 }
               ]
             },
@@ -241,6 +268,20 @@
               "weekday": "Quinta",
               "checkouts": [
                 {
+                  "property": "Blanc 18 3.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Blanc 28 2.10",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 6
+                },
+                {
                   "property": "Canal L",
                   "back_to_back": false,
                   "nights": null,
@@ -273,6 +314,13 @@
               "date": "2026-12-19",
               "weekday": "Sábado",
               "checkouts": [
+                {
+                  "property": "Barroka AQ",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
+                },
                 {
                   "property": "Blanc 18 1.7 A",
                   "back_to_back": false,
