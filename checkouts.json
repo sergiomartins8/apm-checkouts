@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:15:12+00:00",
+  "generated_at": "2026-12-17T21:33:02+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-17",
@@ -350,13 +350,6 @@
               "weekday": "Sábado",
               "checkouts": [
                 {
-                  "property": "Barroka AQ",
-                  "back_to_back": true,
-                  "nights": 3,
-                  "people": 4,
-                  "empty_days": null
-                },
-                {
                   "property": "Blanc 18 1.7 A",
                   "back_to_back": false,
                   "nights": null,
@@ -376,13 +369,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 12
-                },
-                {
-                  "property": "Gloria 1F",
-                  "back_to_back": true,
-                  "nights": 6,
-                  "people": 1,
-                  "empty_days": null
                 }
               ]
             },
@@ -494,7 +480,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 9
                 }
               ]
             },
