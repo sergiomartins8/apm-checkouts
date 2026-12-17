@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:00:19+00:00",
+  "generated_at": "2026-12-17T14:56:19+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-17",
@@ -34,9 +34,9 @@
               "checkouts": [
                 {
                   "property": "Blanc 18 3.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 37,
+                  "people": 1,
                   "empty_days": null
                 },
                 {
@@ -304,9 +304,9 @@
               "checkouts": [
                 {
                   "property": "Blanc 18 3.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 37,
+                  "people": 1,
                   "empty_days": null
                 },
                 {
