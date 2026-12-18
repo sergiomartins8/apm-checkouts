@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T14:37:49+00:00",
+  "generated_at": "2026-12-18T20:18:17+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-18",
@@ -145,6 +145,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 11
+                },
+                {
+                  "property": "Blanc 28 2.10",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
                 },
                 {
                   "property": "Canal G",
@@ -342,7 +349,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 6
+                  "empty_days": 1
                 },
                 {
                   "property": "Canal L",
@@ -383,6 +390,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 11
+                },
+                {
+                  "property": "Blanc 28 2.10",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
                 },
                 {
                   "property": "Canal G",
