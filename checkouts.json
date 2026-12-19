@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:47:17+00:00",
+  "generated_at": "2026-12-19T18:02:20+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-19",
@@ -116,6 +116,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": null
+                },
+                {
+                  "property": "iConik 3.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 10
                 }
               ]
             }
@@ -134,6 +141,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 10
+                },
+                {
+                  "property": "White 405",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
                 }
               ]
             }
@@ -285,7 +299,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 6
+                  "empty_days": 1
                 }
               ]
             },
@@ -312,6 +326,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 10
+                },
+                {
+                  "property": "White 405",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
                 }
               ]
             }
@@ -501,6 +522,19 @@
               "checkouts": [
                 {
                   "property": "Cais do Sal J",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 7
+                }
+              ]
+            },
+            {
+              "date": "2026-12-24",
+              "weekday": "Quinta",
+              "checkouts": [
+                {
+                  "property": "DOCA 1 A 1.2",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
