@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:20:22+00:00",
+  "generated_at": "2026-12-19T13:01:48+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-19",
@@ -62,10 +62,10 @@
               "checkouts": [
                 {
                   "property": "Blanc 18 1.7 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 11
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 1,
+                  "empty_days": null
                 },
                 {
                   "property": "Blanc 28 2.10",
@@ -387,7 +387,7 @@
                 {
                   "property": "Beira Ria 2",
                   "back_to_back": true,
-                  "nights": 4,
+                  "nights": 1,
                   "people": 2,
                   "empty_days": null
                 },
@@ -406,10 +406,10 @@
               "checkouts": [
                 {
                   "property": "Blanc 18 1.7 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 11
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 1,
+                  "empty_days": null
                 },
                 {
                   "property": "Blanc 28 2.10",
@@ -489,6 +489,19 @@
           "team": "Margarida",
           "days": [
             {
+              "date": "2026-12-22",
+              "weekday": "Terça",
+              "checkouts": [
+                {
+                  "property": "Cais do Sal J",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 7
+                }
+              ]
+            },
+            {
               "date": "2026-12-26",
               "weekday": "Sábado",
               "checkouts": [
@@ -536,7 +549,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 19
+                  "empty_days": 9
                 },
                 {
                   "property": "Ruela 96",
@@ -557,13 +570,6 @@
                   "nights": 7,
                   "people": 3,
                   "empty_days": null
-                },
-                {
-                  "property": "Beira Ria 2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 9
                 }
               ]
             },
