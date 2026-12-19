@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:01:48+00:00",
+  "generated_at": "2026-12-19T13:06:02+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-19",
@@ -60,13 +60,6 @@
               "date": "2026-12-19",
               "weekday": "Sábado",
               "checkouts": [
-                {
-                  "property": "Blanc 18 1.7 A",
-                  "back_to_back": true,
-                  "nights": 1,
-                  "people": 1,
-                  "empty_days": null
-                },
                 {
                   "property": "Blanc 28 2.10",
                   "back_to_back": false,
@@ -159,6 +152,13 @@
                   "nights": 1,
                   "people": 2,
                   "empty_days": null
+                },
+                {
+                  "property": "Blanc 18 1.7 A",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 10
                 },
                 {
                   "property": "GreenView D",
@@ -405,13 +405,6 @@
               "weekday": "Sábado",
               "checkouts": [
                 {
-                  "property": "Blanc 18 1.7 A",
-                  "back_to_back": true,
-                  "nights": 1,
-                  "people": 1,
-                  "empty_days": null
-                },
-                {
                   "property": "Blanc 28 2.10",
                   "back_to_back": false,
                   "nights": null,
@@ -444,6 +437,13 @@
                   "nights": 1,
                   "people": 2,
                   "empty_days": null
+                },
+                {
+                  "property": "Blanc 18 1.7 A",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 10
                 },
                 {
                   "property": "GreenView D",
