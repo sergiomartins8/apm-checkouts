@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:31:51+00:00",
+  "generated_at": "2026-12-20T14:01:12+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-20",
@@ -29,7 +29,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 9
                 },
                 {
                   "property": "iConik 3.1",
@@ -247,7 +247,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 9
                 },
                 {
                   "property": "iConik 3.1",
