@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:28:19+00:00",
+  "generated_at": "2026-12-21T20:43:09+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-21",
@@ -44,7 +44,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 10
                 },
                 {
                   "property": "Blanc 18 1.7 A",
@@ -65,7 +65,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 9
+                  "empty_days": 2
                 }
               ]
             }
@@ -91,7 +91,21 @@
         },
         {
           "team": "Mara Cardoso",
-          "days": []
+          "days": [
+            {
+              "date": "2026-12-22",
+              "weekday": "Terça",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 9
+                }
+              ]
+            }
+          ]
         },
         {
           "team": "Margarida",
@@ -156,7 +170,21 @@
         },
         {
           "team": "Mara Cardoso",
-          "days": []
+          "days": [
+            {
+              "date": "2026-12-22",
+              "weekday": "Terça",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 9
+                }
+              ]
+            }
+          ]
         },
         {
           "team": "Margarida",
@@ -247,7 +275,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 10
                 },
                 {
                   "property": "Blanc 18 1.7 A",
@@ -268,7 +296,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 9
+                  "empty_days": 2
                 }
               ]
             },
@@ -302,6 +330,19 @@
                   "nights": 10,
                   "people": 5,
                   "empty_days": null
+                }
+              ]
+            },
+            {
+              "date": "2026-12-26",
+              "weekday": "Sábado",
+              "checkouts": [
+                {
+                  "property": "Ria Laço F",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
                 }
               ]
             },
@@ -533,7 +574,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 3
                 },
                 {
                   "property": "Blanc 18 1.7 A",
@@ -599,6 +640,13 @@
               "checkouts": [
                 {
                   "property": "Beira Ria Loft",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Blanc 18 1.6 A",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
