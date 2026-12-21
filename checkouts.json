@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T20:43:09+00:00",
+  "generated_at": "2026-12-21T21:41:54+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-21",
@@ -505,19 +505,6 @@
         {
           "team": "Sirlane",
           "days": [
-            {
-              "date": "2026-12-28",
-              "weekday": "Segunda",
-              "checkouts": [
-                {
-                  "property": "Gloria 1F",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
-                }
-              ]
-            },
             {
               "date": "2026-12-29",
               "weekday": "Terça",
