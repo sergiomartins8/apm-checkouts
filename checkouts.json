@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:34:02+00:00",
+  "generated_at": "2026-12-21T08:14:20+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-21",
@@ -66,13 +66,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 9
-                },
-                {
-                  "property": "Ruela 96",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 10
                 }
               ]
             }
@@ -131,6 +124,13 @@
                   "nights": 7,
                   "people": 3,
                   "empty_days": null
+                },
+                {
+                  "property": "Ruela 96",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 9
                 }
               ]
             }
@@ -269,13 +269,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 9
-                },
-                {
-                  "property": "Ruela 96",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 10
                 }
               ]
             },
@@ -289,6 +282,13 @@
                   "nights": 7,
                   "people": 3,
                   "empty_days": null
+                },
+                {
+                  "property": "Ruela 96",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 9
                 }
               ]
             },
