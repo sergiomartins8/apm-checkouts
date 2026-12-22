@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:00:02+00:00",
+  "generated_at": "2026-12-22T10:59:07+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-22",
@@ -275,7 +275,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 9
                 },
                 {
                   "property": "Ria Laço F",
@@ -576,6 +576,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 9
+                },
+                {
+                  "property": "Gloria 1D",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
                 },
                 {
                   "property": "Gran Ria E",
