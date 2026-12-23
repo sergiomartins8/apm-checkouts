@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:12:31+00:00",
+  "generated_at": "2026-12-23T16:02:40+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-23",
@@ -29,7 +29,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 8
+                  "empty_days": 1
                 }
               ]
             }
@@ -165,7 +165,27 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 8
+                  "empty_days": 1
+                }
+              ]
+            },
+            {
+              "date": "2026-12-25",
+              "weekday": "Sexta",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 6
+                },
+                {
+                  "property": "iConik 3.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
                 }
               ]
             }
@@ -335,6 +355,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 4
+                },
+                {
+                  "property": "Tomasias 23 A",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
                 }
               ]
             },
@@ -428,6 +455,13 @@
                 },
                 {
                   "property": "iConik 1.2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 2.1",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -598,6 +632,13 @@
                   "empty_days": null
                 },
                 {
+                  "property": "Gloria 1F",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
                   "property": "Gran Ria E",
                   "back_to_back": false,
                   "nights": null,
@@ -617,13 +658,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 7
-                },
-                {
-                  "property": "Square B",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
                 },
                 {
                   "property": "Tomasias 23 A",
