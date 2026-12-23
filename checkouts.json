@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:00:51+00:00",
+  "generated_at": "2026-12-23T22:31:04+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-23",
@@ -44,10 +44,10 @@
               "checkouts": [
                 {
                   "property": "DOCA 2 A 0.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 7
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 3,
+                  "empty_days": null
                 },
                 {
                   "property": "White 405",
@@ -213,10 +213,10 @@
               "checkouts": [
                 {
                   "property": "DOCA 2 A 0.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 7
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 3,
+                  "empty_days": null
                 },
                 {
                   "property": "White 405",
@@ -263,6 +263,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 3
+                },
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
                 },
                 {
                   "property": "White 405",
@@ -356,6 +363,13 @@
               "date": "2026-12-26",
               "weekday": "Sábado",
               "checkouts": [
+                {
+                  "property": "Canal G",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
+                },
                 {
                   "property": "Ria Laço F",
                   "back_to_back": false,
@@ -518,6 +532,13 @@
               "date": "2027-01-02",
               "weekday": "Sábado",
               "checkouts": [
+                {
+                  "property": "Cais do Sal E",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
                 {
                   "property": "Cais do Sal J",
                   "back_to_back": false,
