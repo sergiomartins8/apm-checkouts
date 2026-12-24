@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:22:23+00:00",
+  "generated_at": "2026-12-24T19:46:29+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-24",
@@ -103,6 +103,13 @@
                   "nights": 2,
                   "people": 3,
                   "empty_days": null
+                },
+                {
+                  "property": "Canal I",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
                 }
               ]
             }
@@ -342,6 +349,13 @@
                   "nights": 2,
                   "people": 3,
                   "empty_days": null
+                },
+                {
+                  "property": "Canal I",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
                 }
               ]
             },
