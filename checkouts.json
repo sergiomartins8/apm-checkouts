@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:32:24+00:00",
+  "generated_at": "2026-12-24T13:05:26+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-24",
@@ -534,6 +534,13 @@
                 },
                 {
                   "property": "NB Life V",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "Vela Marina FF",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
