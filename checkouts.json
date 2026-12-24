@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T13:05:26+00:00",
+  "generated_at": "2026-12-24T17:22:23+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-24",
@@ -88,25 +88,25 @@
         },
         {
           "team": "Margarida",
+          "days": []
+        },
+        {
+          "team": "Sirlane",
           "days": [
             {
               "date": "2026-12-25",
               "weekday": "Sexta",
               "checkouts": [
                 {
-                  "property": "Historia",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "property": "Beira Ria 2",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 3,
                   "empty_days": null
                 }
               ]
             }
           ]
-        },
-        {
-          "team": "Sirlane",
-          "days": []
         }
       ]
     },
@@ -227,19 +227,6 @@
               ]
             },
             {
-              "date": "2026-12-25",
-              "weekday": "Sexta",
-              "checkouts": [
-                {
-                  "property": "Historia",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
-                }
-              ]
-            },
-            {
               "date": "2026-12-26",
               "weekday": "Sábado",
               "checkouts": [
@@ -346,6 +333,19 @@
               ]
             },
             {
+              "date": "2026-12-25",
+              "weekday": "Sexta",
+              "checkouts": [
+                {
+                  "property": "Beira Ria 2",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 3,
+                  "empty_days": null
+                }
+              ]
+            },
+            {
               "date": "2026-12-26",
               "weekday": "Sábado",
               "checkouts": [
@@ -361,7 +361,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 4
+                  "empty_days": 1
                 },
                 {
                   "property": "Tomasias 23 A",
@@ -566,6 +566,19 @@
         {
           "team": "Sirlane",
           "days": [
+            {
+              "date": "2026-12-28",
+              "weekday": "Segunda",
+              "checkouts": [
+                {
+                  "property": "Ria Laço F",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 2
+                }
+              ]
+            },
             {
               "date": "2026-12-29",
               "weekday": "Terça",
