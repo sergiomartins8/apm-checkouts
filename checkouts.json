@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T04:11:26+00:00",
+  "generated_at": "2026-12-25T12:57:10+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-25",
@@ -26,10 +26,10 @@
               "checkouts": [
                 {
                   "property": "iConik 0.1",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 6
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 4,
+                  "empty_days": null
                 },
                 {
                   "property": "iConik 3.1",
@@ -91,7 +91,21 @@
         },
         {
           "team": "Mara Cardoso",
-          "days": []
+          "days": [
+            {
+              "date": "2026-12-26",
+              "weekday": "Sábado",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
+                }
+              ]
+            }
+          ]
         },
         {
           "team": "Margarida",
@@ -148,10 +162,10 @@
                 },
                 {
                   "property": "Tomasias 23 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 5
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 3,
+                  "empty_days": null
                 }
               ]
             }
@@ -210,13 +224,26 @@
               "checkouts": [
                 {
                   "property": "iConik 0.1",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 6
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 4,
+                  "empty_days": null
                 },
                 {
                   "property": "iConik 3.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 5
+                }
+              ]
+            },
+            {
+              "date": "2026-12-26",
+              "weekday": "Sábado",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -421,10 +448,10 @@
                 },
                 {
                   "property": "Tomasias 23 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 5
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 3,
+                  "empty_days": null
                 }
               ]
             },
@@ -652,6 +679,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 1
+                },
+                {
+                  "property": "Tomasias 23 A",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 2
                 }
               ]
             },
