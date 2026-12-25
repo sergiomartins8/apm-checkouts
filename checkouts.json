@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:57:10+00:00",
+  "generated_at": "2026-12-25T19:33:10+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-25",
@@ -159,6 +159,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 1
+                },
+                {
+                  "property": "Ruela 96",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 3,
+                  "empty_days": null
                 },
                 {
                   "property": "Tomasias 23 A",
@@ -391,7 +398,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 9
+                  "empty_days": 3
                 }
               ]
             },
@@ -447,6 +454,13 @@
                   "empty_days": 1
                 },
                 {
+                  "property": "Ruela 96",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 3,
+                  "empty_days": null
+                },
+                {
                   "property": "Tomasias 23 A",
                   "back_to_back": true,
                   "nights": 3,
@@ -482,6 +496,20 @@
                 },
                 {
                   "property": "Blanc 28 2.10",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
+                },
+                {
+                  "property": "Canal K",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
+                },
+                {
+                  "property": "Ruela 96",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -713,6 +741,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": null
+                },
+                {
+                  "property": "GreenView E",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
                 }
               ]
             },
@@ -815,7 +850,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 12
                 },
                 {
                   "property": "Blanc 7 2.3",
