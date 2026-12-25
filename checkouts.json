@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:33:10+00:00",
+  "generated_at": "2026-12-25T23:41:22+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-25",
@@ -36,7 +36,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 5
+                  "empty_days": 1
                 }
               ]
             }
@@ -102,6 +102,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 5
+                },
+                {
+                  "property": "iConik 1.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
                 }
               ]
             }
@@ -133,7 +140,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 5
                 }
               ]
             }
@@ -148,10 +155,10 @@
               "checkouts": [
                 {
                   "property": "Canal G",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 5
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Ria Laço F",
@@ -241,7 +248,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 5
+                  "empty_days": 1
                 }
               ]
             },
@@ -255,6 +262,33 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 5
+                },
+                {
+                  "property": "iConik 1.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
+                }
+              ]
+            },
+            {
+              "date": "2026-12-27",
+              "weekday": "Domingo",
+              "checkouts": [
+                {
+                  "property": "iConik 2.2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
+                },
+                {
+                  "property": "iConik 3.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
                 }
               ]
             }
@@ -332,7 +366,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 5
                 }
               ]
             }
@@ -357,7 +391,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 10
+                  "empty_days": 4
                 },
                 {
                   "property": "Blanc 18 1.7 A",
@@ -371,7 +405,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 9
+                  "empty_days": 5
                 },
                 {
                   "property": "Ria Laço F",
@@ -441,10 +475,10 @@
               "checkouts": [
                 {
                   "property": "Canal G",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 5
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Ria Laço F",
@@ -488,6 +522,13 @@
                   "empty_days": 4
                 },
                 {
+                  "property": "Blanc 18 1.6 A",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 4
+                },
+                {
                   "property": "Blanc 18 1.7 A",
                   "back_to_back": false,
                   "nights": null,
@@ -507,6 +548,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 4
+                },
+                {
+                  "property": "Gloria 1D",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
                 },
                 {
                   "property": "Ruela 96",
@@ -656,6 +704,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": null
+                },
+                {
+                  "property": "White 405",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
                 }
               ]
             },
@@ -681,6 +736,13 @@
               "date": "2026-12-28",
               "weekday": "Segunda",
               "checkouts": [
+                {
+                  "property": "Canal G",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
+                },
                 {
                   "property": "Ria Laço F",
                   "back_to_back": false,
