@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:37:05+00:00",
+  "generated_at": "2026-12-26T23:19:31+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-26",
@@ -58,10 +58,10 @@
                 },
                 {
                   "property": "DOCA 2 A 0.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 4
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "White 405",
@@ -90,10 +90,10 @@
                 },
                 {
                   "property": "Ria Laço F",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Ruela 96",
@@ -140,17 +140,24 @@
               "checkouts": [
                 {
                   "property": "iConik 0.1",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 4,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 1.1",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 3,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 1.2",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
                   "empty_days": 4
-                },
-                {
-                  "property": "iConik 1.1",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 2
                 },
                 {
                   "property": "iConik 2.1",
@@ -190,6 +197,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 4
+                },
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
                 }
               ]
             }
@@ -204,17 +218,17 @@
               "checkouts": [
                 {
                   "property": "Beira Ria 2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 4
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 3,
+                  "empty_days": null
                 },
                 {
                   "property": "Beira Ria Loft",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 4
+                  "empty_days": 1
                 },
                 {
                   "property": "Blanc 18 1.6 A",
@@ -257,6 +271,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 3
+                },
+                {
+                  "property": "Ria Laço F",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Ruela 96",
@@ -362,17 +383,24 @@
               "checkouts": [
                 {
                   "property": "iConik 0.1",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 4,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 1.1",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 3,
+                  "empty_days": null
+                },
+                {
+                  "property": "iConik 1.2",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
                   "empty_days": 4
-                },
-                {
-                  "property": "iConik 1.1",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 2
                 },
                 {
                   "property": "iConik 2.1",
@@ -461,10 +489,10 @@
                 },
                 {
                   "property": "DOCA 2 A 0.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 4
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "White 405",
@@ -485,6 +513,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 4
+                },
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
                 }
               ]
             }
@@ -600,10 +635,10 @@
                 },
                 {
                   "property": "Ria Laço F",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 1
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Ruela 96",
@@ -627,17 +662,17 @@
               "checkouts": [
                 {
                   "property": "Beira Ria 2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 4
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 3,
+                  "empty_days": null
                 },
                 {
                   "property": "Beira Ria Loft",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 4
+                  "empty_days": 1
                 },
                 {
                   "property": "Blanc 18 1.6 A",
@@ -682,6 +717,13 @@
                   "empty_days": 3
                 },
                 {
+                  "property": "Ria Laço F",
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 2,
+                  "empty_days": null
+                },
+                {
                   "property": "Ruela 96",
                   "back_to_back": true,
                   "nights": 1,
@@ -713,6 +755,26 @@
         {
           "team": "Mara Cardoso",
           "days": [
+            {
+              "date": "2026-12-28",
+              "weekday": "Segunda",
+              "checkouts": [
+                {
+                  "property": "iConik 0.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
+                },
+                {
+                  "property": "iConik 1.1",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
+                }
+              ]
+            },
             {
               "date": "2027-01-01",
               "weekday": "Sexta",
@@ -914,6 +976,20 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 1
+                },
+                {
+                  "property": "Beira Ria 2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 2
+                },
+                {
+                  "property": "Beira Ria Loft",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 2
                 },
                 {
                   "property": "Tomasias 23 A",
