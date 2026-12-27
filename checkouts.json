@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T10:56:17+00:00",
+  "generated_at": "2026-12-27T17:43:23+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-27",
@@ -54,10 +54,10 @@
                 },
                 {
                   "property": "iConik 2.2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 4
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "iConik 3.1",
@@ -79,17 +79,17 @@
               "checkouts": [
                 {
                   "property": "Cais do Sal E",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 4
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 3,
+                  "empty_days": null
                 },
                 {
                   "property": "DOCA 2 A 0.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 3
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 4,
+                  "empty_days": null
                 }
               ]
             }
@@ -139,10 +139,10 @@
                 },
                 {
                   "property": "Canal I",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 3
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Canal K",
@@ -227,11 +227,25 @@
               "weekday": "Segunda",
               "checkouts": [
                 {
+                  "property": "Cais do Sal E",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
+                },
+                {
                   "property": "Cais do Sal J",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
                   "empty_days": 1
+                },
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 2
                 }
               ]
             }
@@ -390,10 +404,10 @@
                 },
                 {
                   "property": "iConik 2.2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 4
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "iConik 3.1",
@@ -488,17 +502,17 @@
               "checkouts": [
                 {
                   "property": "Cais do Sal E",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 4
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 3,
+                  "empty_days": null
                 },
                 {
                   "property": "DOCA 2 A 0.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 3
+                  "back_to_back": true,
+                  "nights": 1,
+                  "people": 4,
+                  "empty_days": null
                 }
               ]
             }
@@ -676,10 +690,10 @@
                 },
                 {
                   "property": "Canal I",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 3
+                  "back_to_back": true,
+                  "nights": 3,
+                  "people": 2,
+                  "empty_days": null
                 },
                 {
                   "property": "Canal K",
@@ -755,6 +769,19 @@
               ]
             },
             {
+              "date": "2026-12-29",
+              "weekday": "Terça",
+              "checkouts": [
+                {
+                  "property": "iConik 2.2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 2
+                }
+              ]
+            },
+            {
               "date": "2027-01-01",
               "weekday": "Sexta",
               "checkouts": [
@@ -818,11 +845,25 @@
               "weekday": "Segunda",
               "checkouts": [
                 {
+                  "property": "Cais do Sal E",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 3
+                },
+                {
                   "property": "Cais do Sal J",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
                   "empty_days": 1
+                },
+                {
+                  "property": "DOCA 2 A 0.6",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 2
                 }
               ]
             },
@@ -980,6 +1021,19 @@
               ]
             },
             {
+              "date": "2026-12-30",
+              "weekday": "Quarta",
+              "checkouts": [
+                {
+                  "property": "Canal I",
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 2,
+                  "empty_days": null
+                }
+              ]
+            },
+            {
               "date": "2027-01-01",
               "weekday": "Sexta",
               "checkouts": [
@@ -1064,7 +1118,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 20
                 },
                 {
                   "property": "GreenView F",
