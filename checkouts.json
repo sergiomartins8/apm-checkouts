@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:37:14+00:00",
+  "generated_at": "2026-12-29T14:24:31+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-29",
@@ -388,7 +388,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 2
                 },
                 {
                   "property": "Vela Marina FF",
@@ -632,7 +632,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": 7
+                  "empty_days": 1
                 },
                 {
                   "property": "Tomasias 23 A",
@@ -743,6 +743,19 @@
         {
           "team": "Sirlane",
           "days": [
+            {
+              "date": "2027-01-08",
+              "weekday": "Sexta",
+              "checkouts": [
+                {
+                  "property": "Ria Laço F",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
+                }
+              ]
+            },
             {
               "date": "2027-01-09",
               "weekday": "Sábado",
