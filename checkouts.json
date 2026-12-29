@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T04:07:18+00:00",
+  "generated_at": "2026-12-29T08:24:25+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-29",
@@ -76,13 +76,6 @@
                 },
                 {
                   "property": "Beira Ria 2",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 2
-                },
-                {
-                  "property": "Beira Ria Loft",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
@@ -174,6 +167,13 @@
               "date": "2026-12-30",
               "weekday": "Quarta",
               "checkouts": [
+                {
+                  "property": "Beira Ria Loft",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
+                },
                 {
                   "property": "Canal I",
                   "back_to_back": true,
@@ -477,13 +477,6 @@
                   "empty_days": 2
                 },
                 {
-                  "property": "Beira Ria Loft",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 2
-                },
-                {
                   "property": "Blanc 18 1.7 A",
                   "back_to_back": false,
                   "nights": null,
@@ -524,6 +517,13 @@
               "date": "2026-12-30",
               "weekday": "Quarta",
               "checkouts": [
+                {
+                  "property": "Beira Ria Loft",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
+                },
                 {
                   "property": "Canal I",
                   "back_to_back": true,
