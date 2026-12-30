@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:30:57+00:00",
+  "generated_at": "2026-12-30T18:58:29+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-30",
@@ -72,13 +72,6 @@
                   "back_to_back": true,
                   "nights": 2,
                   "people": 2,
-                  "empty_days": null
-                },
-                {
-                  "property": "GreenView E",
-                  "back_to_back": true,
-                  "nights": 2,
-                  "people": 4,
                   "empty_days": null
                 }
               ]
@@ -429,10 +422,10 @@
                 },
                 {
                   "property": "GreenView E",
-                  "back_to_back": true,
-                  "nights": 1,
-                  "people": 3,
-                  "empty_days": null
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": 1
                 },
                 {
                   "property": "Ruela 96",
@@ -473,13 +466,6 @@
                   "back_to_back": true,
                   "nights": 2,
                   "people": 2,
-                  "empty_days": null
-                },
-                {
-                  "property": "GreenView E",
-                  "back_to_back": true,
-                  "nights": 2,
-                  "people": 4,
                   "empty_days": null
                 }
               ]
