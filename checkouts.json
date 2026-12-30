@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:58:29+00:00",
+  "generated_at": "2026-12-30T19:27:22+00:00",
   "scopes": {
     "today": {
       "start": "2026-12-30",
@@ -332,7 +332,7 @@
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
-                  "empty_days": null
+                  "empty_days": 4
                 }
               ]
             },
