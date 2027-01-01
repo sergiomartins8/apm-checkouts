@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:57:52+00:00",
+  "generated_at": "2027-01-01T14:21:55+00:00",
   "scopes": {
     "today": {
       "start": "2027-01-01",
@@ -51,9 +51,9 @@
               "checkouts": [
                 {
                   "property": "DOCA 2 A 0.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 1,
                   "empty_days": null
                 }
               ]
@@ -469,9 +469,9 @@
               "checkouts": [
                 {
                   "property": "DOCA 2 A 0.6",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
+                  "back_to_back": true,
+                  "nights": 2,
+                  "people": 1,
                   "empty_days": null
                 }
               ]
@@ -523,6 +523,13 @@
               "checkouts": [
                 {
                   "property": "DOCA 1 A 1.2",
+                  "back_to_back": false,
+                  "nights": null,
+                  "people": null,
+                  "empty_days": null
+                },
+                {
+                  "property": "DOCA 2 A 0.6",
                   "back_to_back": false,
                   "nights": null,
                   "people": null,
