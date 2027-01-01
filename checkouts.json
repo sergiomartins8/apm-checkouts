@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:21:55+00:00",
+  "generated_at": "2027-01-01T21:24:48+00:00",
   "scopes": {
     "today": {
       "start": "2027-01-01",
@@ -44,21 +44,7 @@
         },
         {
           "team": "Margarida",
-          "days": [
-            {
-              "date": "2027-01-01",
-              "weekday": "Sexta",
-              "checkouts": [
-                {
-                  "property": "DOCA 2 A 0.6",
-                  "back_to_back": true,
-                  "nights": 2,
-                  "people": 1,
-                  "empty_days": null
-                }
-              ]
-            }
-          ]
+          "days": []
         },
         {
           "team": "Sirlane",
@@ -464,19 +450,6 @@
               ]
             },
             {
-              "date": "2027-01-01",
-              "weekday": "Sexta",
-              "checkouts": [
-                {
-                  "property": "DOCA 2 A 0.6",
-                  "back_to_back": true,
-                  "nights": 2,
-                  "people": 1,
-                  "empty_days": null
-                }
-              ]
-            },
-            {
               "date": "2027-01-02",
               "weekday": "Sábado",
               "checkouts": [
@@ -552,6 +525,13 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 3
+                },
+                {
+                  "property": "Gloria 1F",
+                  "back_to_back": true,
+                  "nights": 5,
+                  "people": 1,
+                  "empty_days": null
                 },
                 {
                   "property": "Ria Laço F",
