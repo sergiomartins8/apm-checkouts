@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:02:44+00:00",
+  "generated_at": "2027-01-02T12:10:00+00:00",
   "scopes": {
     "today": {
       "start": "2027-01-02",
@@ -157,13 +157,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 1
-                },
-                {
-                  "property": "Tomasias 23 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 5
                 }
               ]
             }
@@ -752,13 +745,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 1
-                },
-                {
-                  "property": "Tomasias 23 A",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": 5
                 }
               ]
             },
