@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T02:24:57+00:00",
+  "generated_at": "2027-01-02T09:38:05+00:00",
   "scopes": {
     "today": {
       "start": "2027-01-02",
@@ -83,13 +83,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 2
-                },
-                {
-                  "property": "Vela Marina FF",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
                 },
                 {
                   "property": "White 405",
@@ -508,13 +501,6 @@
                   "nights": null,
                   "people": null,
                   "empty_days": 2
-                },
-                {
-                  "property": "Vela Marina FF",
-                  "back_to_back": false,
-                  "nights": null,
-                  "people": null,
-                  "empty_days": null
                 },
                 {
                   "property": "White 405",
